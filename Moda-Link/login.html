@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Iniciar Sesión - MODA LINK</title>
+  <!-- Íconos Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<!-- Fuente Montserrat -->
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+     <img src="assets/logo.png" alt="Logo MODA LINK" class="logo" />
+    <h1>Inicio de Sesion</h1>
+    <a href="index.html">← Volver a la tienda</a>
+  </header>
+  </header>
+  <nav style="margin-top: 1rem;">
+    <a href="carrito.html"><i class="fas fa-cart-shopping"></i> Carrito (<span id="cantidad-carrito">0</span>)</a> |
+     <a href="carrito.html"><i class="fas fa-cart-shopping"></i> Carrito (<span id="cantidad-carrito">0</span>)</a> |
+  <a href="nosotros.html"><i class="fas fa-users"></i> Nosotros</a> |
+  <a href="contacto.html"><i class="fas fa-envelope"></i> Contacto</a>   |
+  <a href="registro.html">Registro</a>   |
+   </nav>
+<script>
+  const cantidadCarrito = JSON.parse(localStorage.getItem("carrito"))?.length || 0;
+  document.getElementById("cantidad-carrito").textContent = cantidadCarrito;
+</script>
+
+  <main style="text-align: center; margin-top: 2rem;">
+    <h2>Iniciar Sesión</h2>
+    <form onsubmit="iniciarSesion(event)">
+      <input type="text" id="usuario" placeholder="Usuario" required><br><br>
+      <input type="password" id="clave" placeholder="Contraseña" required><br><br>
+      <button type="submit">Entrar</button>
+    </form>
+    <p>¿No tienes cuenta? <a href="registro.html">Regístrate aquí</a></p>
+  </main>
+
+  <script src="login.js"></script>
+  <script src="auth.js"></script>
+</body>
+</html>

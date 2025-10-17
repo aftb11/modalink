@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Contacto - MODA LINK</title>
+  <!-- Íconos Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<!-- Fuente Montserrat -->
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <img src="assets/logo.png" alt="Logo MODA LINK" class="logo" />
+    <h1>Contáctanos</h1>
+    <a href="index.html">← Volver a la tienda</a>
+  </header>
+  <nav style="margin-top: 1rem;">
+    
+    <a href="carrito.html"><i class="fas fa-cart-shopping"></i> Carrito (<span id="cantidad-carrito">0</span>)</a> |
+  <a href="nosotros.html"><i class="fas fa-users"></i> Nosotros</a> |
+  <a href="contacto.html"><i class="fas fa-envelope"></i> Contacto</a>   |
+  <a href="registro.html">Registro</a>   |
+  <a href="login.html">Login</a>
+
+
+    
+  </nav>
+<script>
+  const cantidadCarrito = JSON.parse(localStorage.getItem("carrito"))?.length || 0;
+  document.getElementById("cantidad-carrito").textContent = cantidadCarrito;
+</script>
+
+ <main style="max-width: 600px; margin: auto; padding: 2rem;">
+  <form id="contactForm">
+    <label for="nombre">Nombre completo:</label><br>
+    <input type="text" id="nombre" required><br><br>
+
+    <label for="telefono">Teléfono</label><br>
+    <input tyoe="tel" id="telefono" required><br><br>
+
+    <label for="correo">Correo electrónico:</label><br>
+    <input type="email" id="email" required><br><br>
+
+    <label for="mensaje">Mensaje:</label><br>
+    <textarea id="mensaje" rows="5" required></textarea><br><br>
+
+    <button type="submit">Enviar</button>
+  </form>
+
+  <!-- ⚠️ ESTE TEXTO ES EL QUE DEBE APARECER EN VERDE -->
+  <p id="confirmacion" style="color: green; font-weight: bold; display: none; margin-top: 1rem;">
+    ¡Tu mensaje ha sido enviado con éxito! 📩
+  </p>
+</main>
+
+<script src="contacto.js"></script>
+
+</body>
+</html>
+

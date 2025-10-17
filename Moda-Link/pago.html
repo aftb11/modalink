@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Método de Pago | MODA LINK</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <img src="assets/logo.png" alt="Logo Moda Link" class="logo">
+    <h1>MODA LINK</h1>
+    <p>Atrévete a vestir diferente</p>
+
+    <nav style="margin-top: 1rem;">
+  <a href="index.html"><i class="fas fa-home"></i> Inicio</a> |
+  <a href="carrito.html">
+  <i class="fas fa-cart-shopping"></i> Carrito 
+  (<span id="cantidad-carrito">0</span>)   |
+</a>
+  <a href="nosotros.html"><i class="fas fa-users"></i> Nosotros</a> |
+  <a href="contacto.html"><i class="fas fa-envelope"></i> Contacto</a>   |
+  <a href="registro.html">Registro</a>   |
+  <a href="login.html">Login</a>
+
+
+</nav>
+  </header>
+
+  <main style="max-width: 800px; margin: 2rem auto; background: #fff; padding: 2rem; border-radius: 10px;">
+    <h2 style="text-align:center; color:#b30000;">Selecciona tu método de pago</h2>
+
+    <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; margin-top: 2rem;">
+      <button class="pago-btn" data-tipo="tarjeta">💳 Tarjeta de crédito / débito</button>
+      <button class="pago-btn" data-tipo="efectivo">💵 Efectivo (Efecty, Baloto, Su Red)</button>
+      <button class="pago-btn" data-tipo="banco">🏦 Transferencia bancaria</button>
+    </div>
+
+    <!-- Formulario que aparece dinámicamente -->
+    <form id="formPago" style="display:none; margin-top:2rem;">
+      <h3 id="titulo-forma" style="color:#b30000;"></h3>
+
+      <label>Nombre completo:</label>
+      <input type="text" id="nombre" required><br><br>
+
+      <label>Cédula:</label>
+      <input type="text" id="cedula" required><br><br>
+
+      <label>Celular:</label>
+      <input type="text" id="celular" required><br><br>
+
+      <div id="datosTarjeta" style="display:none;">
+        <label>Número de cuenta / tarjeta:</label>
+        <input type="text" id="numeroCuenta"><br><br>
+      </div>
+
+      <button type="submit" style="background:#b30000; color:white; padding:10px; border:none; border-radius:5px; cursor:pointer;">
+        Confirmar pago
+      </button>
+    </form>
+  </main>
+
+  <script>
+    const botones = document.querySelectorAll('.pago-btn');
+    const formulario = document.getElementById('formPago');
+    const datosTarjeta = document.getElementById('datosTarjeta');
+    const tituloForma = document.getElementById('titulo-forma');
+
+    botones.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const tipo = btn.dataset.tipo;
+        formulario.style.display = 'block';
+
+        if (tipo === 'tarjeta') {
+          datosTarjeta.style.display = 'block';
+          tituloForma.textContent = "Pago con Tarjeta";
+        } else if (tipo === 'efectivo') {
+          datosTarjeta.style.display = 'none';
+          tituloForma.textContent = "Pago en Efectivo";
+        } else {
+          datosTarjeta.style.display = 'none';
+          tituloForma.textContent = "Transferencia Bancaria";
+        }
+      });
+    });
+
+    formulario.addEventListener('submit', (e) => {
+      e.preventDefault();
+      alert('¡Pago confirmado exitosamente!');
+      window.location.href = "confirmacion.html";
+    });
+  </script>
+</body>
+</html>

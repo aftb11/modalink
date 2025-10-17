@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Nosotros - MODA LINK</title>
+  <!-- Íconos Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<!-- Fuente Montserrat -->
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <img src="assets/logo.png" alt="Logo Moda Link" class="logo" />
+    <h1>MODA LINK</h1>
+    <p class="slogan">Atrévete a vestir diferente</p>
+    <a href="index.html">← Volver a la tienda</a>
+  </header>
+  <nav style="margin-top: 1rem;">
+    <a href="carrito.html"><i class="fas fa-cart-shopping"></i> Carrito (<span id="cantidad-carrito">0</span>)</a> |
+  <a href="nosotros.html"><i class="fas fa-users"></i> Nosotros</a> |
+  <a href="contacto.html"><i class="fas fa-envelope"></i> Contacto</a>   |
+  <a href="registro.html">Registro</a>    |
+  <a href="login.html">Login</a>
+
+  </nav>
+<script>
+  const cantidadCarrito = JSON.parse(localStorage.getItem("carrito"))?.length || 0;
+  document.getElementById("cantidad-carrito").textContent = cantidadCarrito;
+</script>
+
+  <main style="padding: 2rem; max-width: 800px; margin: auto; text-align: center;">
+    <h2>¿Quiénes somos?</h2>
+    <p>
+      MODA LINK es una empresa emergente dedicada a ofrecer ropa moderna, cómoda y con estilo, enfocada en el público joven que busca destacar con prendas únicas.
+    </p>
+
+    <h3>Misión</h3>
+    <p>Ofrecer prendas de vestir que conecten con la identidad de nuestros clientes, mediante una experiencia de compra práctica y digital.</p>
+
+    <h3>Visión</h3>
+    <p>Ser una tienda de moda reconocida a nivel nacional por nuestra innovación, estilo y compromiso con el cliente.</p>
+
+    <h3>Valores</h3>
+    <ul style="list-style: none; padding: 0;">
+      <li>✔️ Creatividad</li>
+      <li>✔️ Responsabilidad</li>
+      <li>✔️ Compromiso</li>
+      <li>✔️ Pasión por la moda</li>
+    </ul>
+
+    <h3>Nuestro enfoque</h3>
+    <p>
+      Integramos la moda con la tecnología, ofreciendo no solo una tienda online para nuestros clientes, sino también un sistema de gestión interna para optimizar procesos y brindar un mejor servicio.
+    </p>
+  </main>
+</body>
+</html>

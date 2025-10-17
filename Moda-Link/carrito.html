@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carrito de Compras | MODA LINK</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <img src="assets/logo.png" alt="Logo Moda Link" class="logo">
+    <h1>MODA LINK</h1>
+    <p>Atrévete a vestir diferente</p>
+
+    <nav style="margin-top: 1rem;">
+  <a href="index.html"><i class="fas fa-home"></i> Inicio</a> |
+  <a href="carrito.html">
+  <i class="fas fa-cart-shopping"></i> Carrito 
+  (<span id="cantidad-carrito">0</span>)   |
+</a>
+  <a href="nosotros.html"><i class="fas fa-users"></i> Nosotros</a> |
+  <a href="contacto.html"><i class="fas fa-envelope"></i> Contacto</a>   |
+  <a href="registro.html">Registro</a>   |
+  <a href="login.html">Login</a>
+
+
+</nav>
+  </header>
+
+  <main style="max-width: 900px; margin: 2rem auto;">
+    <h2 style="text-align:center; color:#b30000;">🛒 Tu Carrito</h2>
+    <div id="carrito-container" class="carrito-container"></div>
+    <div id="total" class="total"></div>
+
+    <div style="text-align:center; margin-top:2rem;">
+      <button onclick="finalizarCompra()" class="btn-finalizar">Finalizar compra</button>
+    </div>
+  </main>
+
+  <script src="carrito.js"></script>
+</body>
+</html>

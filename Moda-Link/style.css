@@ -1,0 +1,240 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding-top: 70px;  /* espacio para que el nav no tape el contenido */
+  background-color: #fefefe;
+  color: #111;
+}
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #fefefe;
+  color: #333;
+}
+
+header {
+  text-align: center;
+  background: #a30000;
+  color: white;
+  padding: 1em;
+}
+
+.logo {
+  width: 80px;
+  height: auto;
+}
+
+.catalogo {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.card {
+  border: 1px solid #ccc;
+  padding: 1rem;
+  width: 200px;
+  background: white;
+  border-radius: 8px;
+  text-align: center;
+}
+
+button {
+  background: #a30000;
+  color: white;
+  border: none;
+  padding: 0.5em;
+  cursor: pointer;
+  border-radius: 5px;
+}
+/* --- Responsive general --- */
+@media (max-width: 768px) {
+  .productos, .contenedor-carrito {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card {
+    width: 90%;
+    margin-bottom: 1rem;
+  }
+
+  header {
+    padding: 1rem;
+    font-size: 14px;
+  }
+
+  nav {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 1rem;
+  }
+
+  button {
+    width: 90%;
+    margin: 0.5rem auto;
+  }
+
+  main {
+    padding: 1rem;
+  }
+}
+ /* ===== Estilo global para los enlaces ===== */
+a {
+  color: white !important;
+  text-decoration: none !important;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #ebd393 !important;
+ }
+ /* Barra de navegación */
+/* Barra de navegación fija */
+/* Barra de navegación fija con sombra */
+nav {
+  background-color: #b30000;   /* rojo corporativo */
+  padding: 1rem;
+  text-align: center;
+  position: sticky;            /* fija arriba */
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.3); /* sombra elegante */
+}
+
+nav a {
+  color: white !important;
+  text-decoration: none !important;
+  font-weight: bold;
+  margin: 0 15px;
+  transition: color 0.3s ease;
+}
+
+
+nav a:hover {
+  color: #ebd393 !important;
+}
+/* ===== Estilos para el saludo y logout ===== */
+.saludo {
+  background-color: rgba(255, 255, 255, 0.15);
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  margin-right: 10px;
+  font-weight: bold;
+}
+
+#logout {
+  background-color: white;
+  color: #b30000 !important;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+#logout:hover {
+  background-color: #f0f0f0;
+  color: #800000 !important;
+}
+
+.logout-msg {
+  display: none;
+  color: white;
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: bold;
+  margin-left: 10px;
+  animation: fadeOut 2s forwards;
+}
+
+@keyframes fadeOut {
+  0% { opacity: 1; }
+  80% { opacity: 1; }
+  100% { opacity: 0; }
+}
+.img-producto {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+.card img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+.producto-img {
+  width: 180px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+.filtros {
+  display: flex;
+  justify-content: center;   /* Centra los botones horizontalmente */
+  flex-wrap: wrap;           /* Hace que se acomoden bien si hay muchos */
+  gap: 10px;                 /* Espacio entre botones */
+  margin: 20px 0;
+}
+
+.filtros button {
+  background-color: #b30000;  /* Rojo de tu marca */
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.filtros button:hover {
+  background-color: #ff0000;  /* Más claro al pasar el mouse */
+  transform: scale(1.05);     /* Pequeño efecto de agrandamiento */
+}
+.carrito-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.btn-finalizar {
+  background-color: #b30000;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn-finalizar:hover {
+  background-color: #ff0000;
+  transform: scale(1.05);
+}
+
+.btn-eliminar {
+  background-color: gray;
+  color: white;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
